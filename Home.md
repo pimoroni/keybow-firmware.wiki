@@ -15,6 +15,7 @@ This roadmap indicates features planned for Keybow in no particular order of pri
 * USB Host -> Keybow Control (for settings/commands/state switching/light control etc) - https://github.com/pimoroni/keybow-firmware/issues/13
 * Timer Support - https://github.com/pimoroni/keybow-firmware/issues/15
 * Alternate keyboard layout support - https://github.com/pimoroni/keybow-firmware/issues/3
+* Limited write access to /boot for data saving and (possibly) code upload
 
 ## Keybow Community Projects
 
